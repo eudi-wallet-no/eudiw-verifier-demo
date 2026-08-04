@@ -26,6 +26,8 @@ services:
       args:
         GIT_PACKAGE_TOKEN: ${GIT_PACKAGE_TOKEN}
         GIT_PACKAGE_USERNAME: ${GIT_PACKAGE_USERNAME}
+    env_file:
+      - ${EUDIW_VERIFIER_DEMO_ENV}
     environment:
       spring_profiles_active: docker
     ports:

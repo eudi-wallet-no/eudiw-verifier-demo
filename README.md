@@ -17,6 +17,10 @@ Digdir demo brukarstad for verification of verifiable credentials for the digita
 
 ## Running the application locally
 
+## Secrets
+Clone https://github.com/eudi-wallet-no/eudiw-developer-secrets and follow the instructions in the README.
+
+## Running the application
 ### Maven (dev profile)
 
 The local hosts file should include:
@@ -33,7 +37,7 @@ The application can be started with Maven:
 ```
 mvn spring-boot:run -Dspring-boot.run.profiles=dev
 ```
-Or, if you are using IntelliJ (with `dev` profile). 
+Or, if you are using IntelliJ (with `dev` profile).
 
 The application will run on https://abr.vc.local:8080/ with the `dev` profile.
 
